@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KMB 904 — Hong Kong timetable</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+    body {
+      background-color: #87ceeb;
+      font-family: system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .panel {
+      background: #fff;
+      color: #1a1a1a;
+      max-width: 36rem;
+      width: 100%;
+      padding: 1.75rem 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+    }
+    .panel h1 {
+      margin: 0 0 0.35rem;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+    .panel .subtitle {
+      margin: 0 0 1.25rem;
+      font-size: 0.9rem;
+      color: #444;
+      line-height: 1.45;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #555;
+      margin-bottom: 1rem;
+      line-height: 1.5;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      margin-bottom: 1rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.5rem 0.4rem;
+      border-bottom: 1px solid #e8e8e8;
+      vertical-align: top;
+    }
+    th {
+      font-weight: 600;
+      color: #333;
+      background: #f5f7fa;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .dir {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+    .note {
+      font-size: 0.8rem;
+      color: #666;
+      margin: 0 0 1.25rem;
+      line-height: 1.45;
+    }
+    .note a {
+      color: #0b5cab;
+    }
+    button {
+      display: block;
+      width: 100%;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background: #1a1a1a;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    button:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>KMB 904 — Hong Kong</h1>
+    <p class="subtitle">
+      <strong>Hong Kong</strong> cross-harbour bus <strong>904</strong> (過海隧巴904), Western Harbour Tunnel:
+      <span class="dir">Lai Chi Kok</span> (荔枝角) ↔ <span class="dir">Kennedy Town</span> (堅尼地城).
+      Joint: <strong>KMB</strong> (九巴) &amp; <strong>Citybus</strong> (城巴).
+    </p>
+    <p class="meta">
+      Hong Kong service · Journey about 50 min · Route about 14 km · Full fare about HK$12.9 (confirm on vehicle / operator).
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Direction</th>
+          <th>Days</th>
+          <th>Service hours</th>
+          <th>Headway</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="dir" rowspan="2">To Kennedy Town</td>
+          <td>Mon–Sat</td>
+          <td>06:48 – 22:00</td>
+          <td>12–26 min</td>
+        </tr>
+        <tr>
+          <td>Sun &amp; public holidays</td>
+          <td>07:15 – 22:00</td>
+          <td>20–23 min</td>
+        </tr>
+        <tr>
+          <td class="dir" rowspan="2">To Lai Chi Kok</td>
+          <td>Mon–Sat</td>
+          <td>06:18 – 21:00</td>
+          <td>12–26 min</td>
+        </tr>
+        <tr>
+          <td>Sun &amp; public holidays</td>
+          <td>07:15 – 21:00</td>
+          <td>20–23 min</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">
+      Hong Kong times and fares can change. Official sources:
+      <a href="https://search.kmb.hk/KMBWebSite/?action=routesearch&amp;route=904" target="_blank" rel="noopener noreferrer">KMB route 904</a>
+      ·
+      <a href="https://www.citybus.com.hk/routes/index.aspx?intLangID=1" target="_blank" rel="noopener noreferrer">Citybus routes</a>
+      (search route 904 — same joint Hong Kong service).
+    </p>
+    <button type="button" id="bg-btn">Change page background to black</button>
+  </main>
+  <script>
+    document.getElementById("bg-btn").addEventListener("click", function () {
+      document.body.style.backgroundColor = "#000000";
+    });
+  </script>
+</body>
+</html>
